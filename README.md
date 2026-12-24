@@ -13,3 +13,5 @@ A game and simulator that teaches CPU scheduling (Operating Systems project).
 pip install -r requirements.txt
 python -m streamlit run cpu_quest.py
 ```
+## Live demo
+https://your-app.streamlit.app
